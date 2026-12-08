@@ -43,15 +43,16 @@ Gosto de trocar experiências sobre qualidade de software, automação de testes
 
 ## Projetos pessoais
 
-Fora do trabalho, levo projetos próprios do zero até a loja. Os três são publicados na Google Play pela [BluYsh](https://bluyshcorp-hub.github.io), minha conta de desenvolvedor, e estão em teste fechado ([quer testar?](https://groups.google.com/g/testadores-bluysh)).
+Fora do trabalho, levo projetos próprios do zero até a publicação. Os três primeiros são publicados na Google Play pela [BluYsh](https://bluyshcorp-hub.github.io), minha conta de desenvolvedor, e estão em teste fechado ([quer testar?](https://groups.google.com/g/testadores-bluysh)).
 
 | Projeto | O que é | Como testo | Status |
 |---|---|---|---|
 | **[Escalada](https://jeanqa.itch.io/escalada)** | Jogo de plataforma vertical em Godot 4: a Faísca, uma pequena chama, sobe uma montanha de gelo antes que a água a alcance | 36 testes de lógica com golden test dos mapas e 28 testes de cena com gdUnit4 (toque, teclado, gamepad e botão voltar) | v2.5 no itch.io · Android em teste fechado |
 | **Mercado na Memória** | App Android de lista de compras que lembra os preços e mostra onde saiu mais barato (Kotlin e Jetpack Compose) | 74 testes unitários e 15 fluxos ponta a ponta com Maestro, nos temas claro e escuro | v1.0 em teste fechado |
 | **Carretel** | App Android de notas e cartões de estudo numa roda em loop, com revisão espaçada e importação do Anki (Kotlin, Compose e Room) | 466 testes unitários e 14 fluxos ponta a ponta com Maestro; feito em 21 marcos com critérios de aceite | v1.0 em teste fechado |
+| **[Diagnósticos de bancada](https://jeanjonas.github.io/diagnosticos/#inicio)** | App web de consulta para manutenção de computadores: 190 fichas de hardware e software, cada uma com sintomas, causas e fluxograma de testes, mais checklist preventivo e guia de compatibilidade | Lógica de QA aplicada à bancada: partir do sintoma, testar do mais barato para o mais caro e só concluir depois de verificar | No ar |
 
-Em todos uso IA como par de programação e conduzo como projeto de QA: especificação, critérios de aceite, testes automáticos e roteiro de teste no aparelho antes de cada versão.
+Em todos uso IA como par de programação. Nos três primeiros conduzo como projeto de QA: especificação, critérios de aceite, testes automáticos e roteiro de teste no aparelho antes de cada versão.
 
 ## Ferramentas
 
@@ -74,7 +75,7 @@ Em todos uso IA como par de programação e conduzo como projeto de QA: especifi
 
 QA Lead and Senior QA in games, based in Florianópolis, Brazil. I've spent 7 years in software quality, all of them on online card and board games at Fontec (MegaJogos / GameVelvet). I started as a testing intern and now coordinate a team of 5 QAs, while still working hands-on on test strategy and automation (Python, Cypress, Appium and Unity, running in CI/CD). The games I helped ship add up to 21M+ downloads on Google Play.
 
-Side projects, all published on Google Play by [BluYsh](https://bluyshcorp-hub.github.io), my developer account, and currently in closed testing: [Escalada](https://jeanqa.itch.io/escalada), a vertical platformer in Godot 4 (v2.5 on itch.io, with 36 logic tests and 28 gdUnit4 scene tests); Mercado na Memória, a shopping list app that remembers prices (74 unit tests, 15 Maestro end-to-end flows); and Carretel, a looping notebook with spaced-repetition cards and Anki import (466 unit tests, 14 Maestro flows).
+Side projects: three Android titles, all published on Google Play by [BluYsh](https://bluyshcorp-hub.github.io), my developer account, and currently in closed testing: [Escalada](https://jeanqa.itch.io/escalada), a vertical platformer in Godot 4 (v2.5 on itch.io, with 36 logic tests and 28 gdUnit4 scene tests); Mercado na Memória, a shopping list app that remembers prices (74 unit tests, 15 Maestro end-to-end flows); and Carretel, a looping notebook with spaced-repetition cards and Anki import (466 unit tests, 14 Maestro flows). I also built [Diagnósticos de bancada](https://jeanjonas.github.io/diagnosticos/#inicio), a web app (in Portuguese) for PC repair with 190 troubleshooting sheets that apply QA thinking to the bench.
 
 I enjoy exchanging experiences about software quality, test automation and game development. More on my [portfolio](https://jeanjonas.github.io/?lang=en).
 </details>
