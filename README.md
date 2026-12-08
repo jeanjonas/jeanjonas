@@ -2,8 +2,8 @@
 <p align="center"><b>QA Lead & QA Sênior em games</b> · Florianópolis, Brasil</p>
 
 <p align="center">
-  <a href="https://jeanjonas.github.io"><img src="https://img.shields.io/badge/Portfólio-jeanjonas.github.io-f0a830?style=for-the-badge&labelColor=16181b" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/jeanjonas/"><img src="https://img.shields.io/badge/LinkedIn-jeanjonas-f0a830?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=16181b" alt="LinkedIn"></a>
+  <a href="https://jeanjonas.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-jeanjonas.github.io-f0a830?style=for-the-badge&labelColor=16181b" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/jeanjonas/"><img src="https://img.shields.io/badge/LinkedIn-jeanjonas-f0a830?style=for-the-badge&labelColor=16181b" alt="LinkedIn"></a>
   <a href="mailto:jeansilvaqa@gmail.com"><img src="https://img.shields.io/badge/E--mail-jeansilvaqa@gmail.com-f0a830?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16181b" alt="E-mail"></a>
 </p>
 
